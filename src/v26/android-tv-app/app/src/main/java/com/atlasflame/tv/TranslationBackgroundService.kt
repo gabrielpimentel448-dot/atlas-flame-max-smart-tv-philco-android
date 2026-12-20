@@ -34,5 +34,6 @@ class TranslationBackgroundService : Service() {
         wifiLock?.release()
         super.onDestroy()
     }
+
     override fun onBind(intent: Intent?): IBinder? = null
 }
