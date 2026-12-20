@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Atlas Flame AI</string>
+    <string name="configure_captions">Configurar legendas globais</string>
+    <string name="caption_service_enabled">Booster de legendas ativo. Texto capturado é exibido sem tradução.</string>
+    <string name="caption_service_disabled">Ative o Serviço de Acessibilidade para permitir legendas sobre outros apps.</string>
+    <string name="caption_accessibility_service">Atlas Flame — Booster de legendas</string>
+    <string name="caption_accessibility_description">Lê texto exibido pelo app ativo para formatá-lo como legenda sobreposta. O acesso é opcional e deve ser ativado nas configurações de Acessibilidade. A versão atual repassa o texto sem tradução.</string>
+</resources>
